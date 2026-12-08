@@ -1,0 +1,58 @@
+name: Build Windows Desktop EXE (Win 7-11)
+
+on:
+  workflow_dispatch:
+    inputs:
+      server_url:
+        description: 'URL Server KantorRelay (contoh: https://domain-anda.run.app)'
+        required: false
+        default: 'https://ais-pre-jiva7nlp77qu4yc7xvturm-732700214115.asia-southeast1.run.app'
+  push:
+    branches:
+      - main
+    paths:
+      - 'desktop/**'
+      - '.github/workflows/build-windows-exe.yml'
+
+jobs:
+  build-windows-exe:
+    runs-on: windows-latest
+    env:
+      CSC_IDENTITY_AUTO_DISCOVERY: 'false'
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Configure server URL
+        shell: pwsh
+        working-directory: desktop
+        run: |
+          $url = "${{ github.event.inputs.server_url }}"
+          if ([string]::IsNullOrWhiteSpace($url)) {
+            $url = "${{ vars.KANTOR_RELAY_URL }}"
+          }
+          if (-not [string]::IsNullOrWhiteSpace($url)) {
+            @{ serverUrl = $url.Trim() } | ConvertTo-Json | Set-Content -Path "config.json" -Encoding UTF8
+          }
+          Get-Content "config.json"
+
+      - name: Install desktop dependencies
+        working-directory: desktop
+        run: npm install
+
+      - name: Build Windows 7-11 NSIS installer (.exe)
+        working-directory: desktop
+        run: npm run build:win
+
+      - name: Upload Windows .exe Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: KantorRelay-Windows-7-11-Installer
+          path: desktop/dist/*.exe
+          if-no-files-found: error

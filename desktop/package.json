@@ -1,0 +1,35 @@
+{
+  "name": "kantor-relay-desktop",
+  "version": "1.0.0",
+  "description": "KantorRelay Desktop App (Kompatibel Windows 7, 8, 10, dan 11)",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:win": "electron-builder --win nsis --ia32 --x64"
+  },
+  "devDependencies": {
+    "electron": "22.3.27",
+    "electron-builder": "23.6.0"
+  },
+  "build": {
+    "appId": "com.kantorrelay.desktop",
+    "productName": "KantorRelay",
+    "files": [
+      "main.cjs",
+      "config.json",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64", "ia32"]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

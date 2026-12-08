@@ -1,0 +1,6 @@
+{
+  "name": "KantorRelay",
+  "description": "Aplikasi kendali komputer karyawan dan pengambilan file desain lintas jaringan (beda WiFi/ISP) berbasis WebSocket Relay dan WebRTC.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

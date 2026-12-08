@@ -1,0 +1,220 @@
+{
+  "workstations": [
+    {
+      "id": "ws-agent-1e8b9d5b",
+      "name": "Laptop-Studio-Luar",
+      "employeeName": "Budi Santoso",
+      "roleTitle": "Agen Browser Karyawan",
+      "networkLabel": "WiFi Rumah / Hotspot",
+      "locationLabel": "Luar Kantor",
+      "osLabel": "Linux x86_64",
+      "status": "offline",
+      "sourceType": "browser",
+      "pairingCode": "948333",
+      "lastActiveAt": "2026-12-08T09:07:01.346Z",
+      "sharedFolderName": "Belum memilih folder",
+      "screenSharing": false,
+      "files": []
+    },
+    {
+      "id": "ws-raka-studio",
+      "name": "PC-Raka-Desain",
+      "employeeName": "Raka Pratama",
+      "roleTitle": "Senior Brand Designer",
+      "networkLabel": "WiFi Indihome · Kemang",
+      "locationLabel": "Jakarta Selatan",
+      "osLabel": "Windows 11 Pro",
+      "status": "online",
+      "sourceType": "studio-host",
+      "pairingCode": "482910",
+      "lastActiveAt": "2026-12-08T09:49:52.984Z",
+      "sharedFolderName": "D:\\Project-Desain-Klien",
+      "screenSharing": true,
+      "previewImageUrl": "/src/assets/images/workstation_desktop_preview_1796720386914.jpg",
+      "files": [
+        {
+          "id": "e94f821ae6c4",
+          "name": "Aurora_Architects_Logo.svg",
+          "relativePath": "Brand-Logo/Aurora_Architects_Logo.svg",
+          "folder": "Brand-Logo",
+          "extension": "svg",
+          "sizeBytes": 521,
+          "modifiedAt": "2026-12-08T09:11:30.725Z",
+          "category": "vector",
+          "previewUrl": "/api/workstations/ws-raka-studio/files/preview?path=Brand-Logo%2FAurora_Architects_Logo.svg",
+          "mimeType": "image/svg+xml"
+        },
+        {
+          "id": "96e8c8191af1",
+          "name": "Palet_Warna_Brand.json",
+          "relativePath": "Brand-Logo/Palet_Warna_Brand.json",
+          "folder": "Brand-Logo",
+          "extension": "json",
+          "sizeBytes": 385,
+          "modifiedAt": "2026-12-08T09:11:30.725Z",
+          "category": "ui",
+          "mimeType": "application/json"
+        },
+        {
+          "id": "0d00f6a996d3",
+          "name": "Panduan_Cetak_Kemasan.pdf",
+          "relativePath": "Dokumen-Cetak/Panduan_Cetak_Kemasan.pdf",
+          "folder": "Dokumen-Cetak",
+          "extension": "pdf",
+          "sizeBytes": 637,
+          "modifiedAt": "2026-12-08T09:11:30.726Z",
+          "category": "document",
+          "mimeType": "application/pdf"
+        },
+        {
+          "id": "98fc4411b7e2",
+          "name": "Aurora_Coffee_Mockup_Final.jpg",
+          "relativePath": "Kemasan/Aurora_Coffee_Mockup_Final.jpg",
+          "folder": "Kemasan",
+          "extension": "jpg",
+          "sizeBytes": 659662,
+          "modifiedAt": "2026-12-08T09:11:30.725Z",
+          "category": "raster",
+          "previewUrl": "/api/workstations/ws-raka-studio/files/preview?path=Kemasan%2FAurora_Coffee_Mockup_Final.jpg",
+          "mimeType": "image/jpeg"
+        }
+      ]
+    },
+    {
+      "id": "ws-dina-mac",
+      "name": "MacBook-Dina-UI",
+      "employeeName": "Dina Larasati",
+      "roleTitle": "Product & UI Designer",
+      "networkLabel": "Biznet Fiber · Dago",
+      "locationLabel": "Bandung",
+      "osLabel": "macOS Sequoia 15.2",
+      "status": "online",
+      "sourceType": "studio-host",
+      "pairingCode": "739104",
+      "lastActiveAt": "2026-12-08T09:03:24.393Z",
+      "sharedFolderName": "~/Documents/Studio-Assets",
+      "screenSharing": true,
+      "previewImageUrl": "/src/assets/images/design_mobile_ui_kit_1796720386083.jpg",
+      "files": [
+        {
+          "id": "15ea2a23b5ab",
+          "name": "Artboard_Workspace_Capture.jpg",
+          "relativePath": "Social-Campaign/Artboard_Workspace_Capture.jpg",
+          "folder": "Social-Campaign",
+          "extension": "jpg",
+          "sizeBytes": 578146,
+          "modifiedAt": "2026-12-08T09:11:30.727Z",
+          "category": "raster",
+          "previewUrl": "/api/workstations/ws-dina-mac/files/preview?path=Social-Campaign%2FArtboard_Workspace_Capture.jpg",
+          "mimeType": "image/jpeg"
+        },
+        {
+          "id": "214b0de7864c",
+          "name": "Banner_Kampanye_Desember.svg",
+          "relativePath": "Social-Campaign/Banner_Kampanye_Desember.svg",
+          "folder": "Social-Campaign",
+          "extension": "svg",
+          "sizeBytes": 534,
+          "modifiedAt": "2026-12-08T09:11:30.726Z",
+          "category": "vector",
+          "previewUrl": "/api/workstations/ws-dina-mac/files/preview?path=Social-Campaign%2FBanner_Kampanye_Desember.svg",
+          "mimeType": "image/svg+xml"
+        },
+        {
+          "id": "10be0c770351",
+          "name": "Payflex_Icon_Grid.svg",
+          "relativePath": "UI-Fintech/Payflex_Icon_Grid.svg",
+          "folder": "UI-Fintech",
+          "extension": "svg",
+          "sizeBytes": 553,
+          "modifiedAt": "2026-12-08T09:11:30.726Z",
+          "category": "vector",
+          "previewUrl": "/api/workstations/ws-dina-mac/files/preview?path=UI-Fintech%2FPayflex_Icon_Grid.svg",
+          "mimeType": "image/svg+xml"
+        },
+        {
+          "id": "31518cd6d8f4",
+          "name": "Payflex_Mobile_Presentation.jpg",
+          "relativePath": "UI-Fintech/Payflex_Mobile_Presentation.jpg",
+          "folder": "UI-Fintech",
+          "extension": "jpg",
+          "sizeBytes": 728811,
+          "modifiedAt": "2026-12-08T09:11:30.726Z",
+          "category": "raster",
+          "previewUrl": "/api/workstations/ws-dina-mac/files/preview?path=UI-Fintech%2FPayflex_Mobile_Presentation.jpg",
+          "mimeType": "image/jpeg"
+        }
+      ]
+    }
+  ],
+  "transfers": [
+    {
+      "id": "tr-528e658d",
+      "workstationId": "ws-raka-studio",
+      "workstationName": "PC-Raka-Desain",
+      "employeeName": "Raka Pratama",
+      "fileName": "Aurora_Coffee_Mockup_Final.jpg",
+      "relativePath": "Kemasan/Aurora_Coffee_Mockup_Final.jpg",
+      "sizeBytes": 659662,
+      "transferredAt": "2026-12-08T09:04:12.154Z",
+      "status": "completed"
+    },
+    {
+      "id": "tr-seed-1",
+      "workstationId": "ws-raka-studio",
+      "workstationName": "PC-Raka-Desain",
+      "employeeName": "Raka Pratama",
+      "fileName": "Aurora_Coffee_Mockup_Final.jpg",
+      "relativePath": "Kemasan/Aurora_Coffee_Mockup_Final.jpg",
+      "sizeBytes": 659662,
+      "transferredAt": "2026-12-08T08:45:24.398Z",
+      "status": "completed"
+    }
+  ],
+  "commands": [
+    {
+      "id": "cmd-0ae32cd0",
+      "workstationId": "ws-raka-studio",
+      "type": "pointer",
+      "summary": "Klik kanan di koordinat (33%, 44%)",
+      "payload": {
+        "x": 33,
+        "y": 44,
+        "button": "right"
+      },
+      "sentAt": "2026-12-08T09:49:52.850Z",
+      "acknowledged": true
+    },
+    {
+      "id": "cmd-ce682b50",
+      "workstationId": "ws-raka-studio",
+      "type": "clipboard",
+      "summary": "Salin ke clipboard: \"#1D4ED8 - Warna Utama Studio\"",
+      "payload": {
+        "text": "#1D4ED8 - Warna Utama Studio"
+      },
+      "sentAt": "2026-12-08T09:04:51.458Z",
+      "acknowledged": true
+    },
+    {
+      "id": "cmd-seed-1",
+      "workstationId": "ws-raka-studio",
+      "type": "notice",
+      "summary": "Pesan layar: \"Tolong siapkan final PDF kemasan Aurora sebelum jam 15.00\"",
+      "payload": {
+        "message": "Tolong siapkan final PDF kemasan Aurora sebelum jam 15.00"
+      },
+      "sentAt": "2026-12-08T08:38:24.398Z",
+      "acknowledged": true
+    }
+  ],
+  "pairingTokens": [
+    {
+      "code": "948333",
+      "createdAt": "2026-12-08T09:05:03.643Z",
+      "expiresAt": "2026-12-08T09:20:03.643Z",
+      "label": "PC Desain Budi (Bekasi)",
+      "usedByWorkstationId": "ws-agent-1e8b9d5b"
+    }
+  ]
+}
