@@ -30,7 +30,6 @@ interface AppStateSnapshot {
   transfers: TransferRecord[];
   commands: RemoteCommandRecord[];
   pairingTokens: PairingToken[];
-  activeTunnelUrl?: string | null;
 }
 
 export default function App() {
@@ -523,7 +522,6 @@ export default function App() {
                 <PairingHubView
                   pairingTokens={state.pairingTokens}
                   authToken={authToken}
-                  activeTunnelUrl={state.activeTunnelUrl || null}
                   onCreateToken={handleCreatePairingToken}
                   onOpenAgentInTab={(code) => {
                     setAgentInitialCode(code);
